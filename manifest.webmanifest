@@ -1,0 +1,18 @@
+{
+  "name": "CelenganMu",
+  "short_name": "CelenganMu",
+  "description": "Ruang kecil untuk impianmu.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#b9dce8",
+  "theme_color": "#b9dce8",
+  "icons": [
+    {
+      "src": "assets/celenganmu-icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
